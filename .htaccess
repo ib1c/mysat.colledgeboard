@@ -1,0 +1,5 @@
+Apache
+DirectoryIndex mysat.collegeboard.orgdashboard.html index.html
+
+RewriteEngine On
+RewriteRule ^$ mysat.collegeboard.orgdashboard.html [L,R=302]
